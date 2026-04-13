@@ -1,0 +1,37 @@
+{
+  "infra": [
+    "Ansible", "Apache", "AWS", "Azure", "CI/CD", "CloudFront", "CloudWatch",
+    "Docker", "EC2", "ECS", "EKS", "Fargate", "GCP", "GitHub Actions",
+    "Grafana", "Helm", "IAM", "Jenkins", "Kubernetes", "Lambda",
+    "Load Balancer", "Prometheus", "S3", "Terraform", "VM", "VPC",
+    "container", "k8s", "nginx"
+  ],
+  "frontend": [
+    "Angular", "App Router", "Babel", "CSS", "Chakra", "Cypress", "DOM",
+    "HTML", "JSX", "Next.js", "Playwright", "Radix", "React", "SWC", "SCSS",
+    "Sass", "Server Component", "Storybook", "Svelte", "TSX", "Tailwind",
+    "Turbopack", "Vite", "Vue", "shadcn", "styled-components", "useCallback",
+    "useContext", "useEffect", "useMemo", "useRef", "useState", "webpack"
+  ],
+  "backend": [
+    "API", "Django", "Drizzle", "Express", "FastAPI", "Firebase", "GraphQL",
+    "Hono", "JWT", "MongoDB", "MySQL", "NestJS", "ORM", "OAuth", "PostgreSQL",
+    "Prisma", "REST", "Redis", "SQL", "Sequelize", "Supabase", "WebSocket",
+    "authentication", "cookie", "endpoint", "gRPC", "microservice",
+    "middleware", "migration", "schema", "session"
+  ],
+  "cli": [
+    "apt", "awk", "brew", "cargo", "chmod", "chown", "code", "curl",
+    "docker", "git", "grep", "kubectl", "make", "npm", "nvim", "pip", "pnpm",
+    "rsync", "scp", "sed", "ssh", "systemctl", "tmux", "vim", "wget", "yarn"
+  ],
+  "concept": [
+    "DRY", "DevOps", "Promise", "SOLID", "TDD", "YAGNI",
+    "abstraction", "agile", "algorithm", "async", "await", "callback",
+    "closure", "data structure", "deadlock", "design pattern",
+    "encapsulation", "garbage collection", "heap", "inheritance",
+    "memory leak", "mutex", "polymorphism", "process", "prototype",
+    "race condition", "recursion", "scrum", "semaphore", "stack", "thread"
+  ],
+  "mixed": []
+}
